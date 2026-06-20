@@ -1,0 +1,21 @@
+Covariance analysis log, written Thu Jun 18 17:32:27 2026
+
+Program: covar
+Working directory: /home/umar/hfpo_da_project/04_md/data/Fenofibric_acid_human_6LX4/analysis/pca_run1
+
+Read 10001 frames from /home/umar/hfpo_da_project/04_md/data/Fenofibric_acid_human_6LX4/md_whole.xtc (time 0 to 100000 ps)
+Read reference structure for fit from /home/umar/hfpo_da_project/04_md/data/Fenofibric_acid_human_6LX4/md.tpr
+Read index groups from /home/umar/hfpo_da_project/04_md/data/Fenofibric_acid_human_6LX4/index.ndx
+
+Analysis group is 'C-alpha' (270 atoms)
+Fit group is 'C-alpha' (270 atoms)
+Analysis is non-mass weighted
+Fit is non-mass weighted
+Diagonalized the 810x810 covariance matrix
+Trace of the covariance matrix before diagonalizing: 3.86284
+Trace of the covariance matrix after diagonalizing: 3.86284
+
+Wrote 810 eigenvalues to eigenval.xvg
+Wrote reference structure to eigenvec.trr
+Wrote average structure to average.pdb and eigenvec.trr
+Wrote eigenvectors 1 to 810 to eigenvec.trr

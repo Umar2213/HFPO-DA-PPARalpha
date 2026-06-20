@@ -1,0 +1,9 @@
+GROMACS 2024.4 (CUDA build, ~/gromacs_cuda)
+  key flags: -ntmpi 1 (avoid domain-decomp crash on small systems),
+             -update cpu (avoid GPU coordinate-update hang)
+MM-GBSA: <fill in exact tool + version you used>
+PLIP v3.0.0
+APBS + pdb2pqr (electrostatics), micromamba env 'struct'
+PyMOL (open-source, env 'struct')
+MDAnalysis 2.7.0 (H-bond analysis)
+Python 3.12

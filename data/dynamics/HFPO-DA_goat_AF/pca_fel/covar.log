@@ -1,0 +1,21 @@
+Covariance analysis log, written Thu Jun 18 17:31:07 2026
+
+Program: covar
+Working directory: /home/umar/hfpo_da_project/04_md/data/HFPO-DA_goat_AF/analysis/pca_run1
+
+Read 10001 frames from /home/umar/hfpo_da_project/04_md/data/HFPO-DA_goat_AF/md_whole.xtc (time 0 to 100000 ps)
+Read reference structure for fit from /home/umar/hfpo_da_project/04_md/data/HFPO-DA_goat_AF/md.tpr
+Read index groups from /home/umar/hfpo_da_project/04_md/data/HFPO-DA_goat_AF/index.ndx
+
+Analysis group is 'C-alpha' (275 atoms)
+Fit group is 'C-alpha' (275 atoms)
+Analysis is non-mass weighted
+Fit is non-mass weighted
+Diagonalized the 825x825 covariance matrix
+Trace of the covariance matrix before diagonalizing: 5.52867
+Trace of the covariance matrix after diagonalizing: 5.52866
+
+Wrote 825 eigenvalues to eigenval.xvg
+Wrote reference structure to eigenvec.trr
+Wrote average structure to average.pdb and eigenvec.trr
+Wrote eigenvectors 1 to 825 to eigenvec.trr
